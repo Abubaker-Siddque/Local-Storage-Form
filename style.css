@@ -47,8 +47,6 @@ body {
   margin: 0 auto;
   padding: 0 18px;
   display: flex;
-  align-items: center;
-  justify-content: space-between;
   gap: 12px;
 }
 
@@ -57,8 +55,8 @@ body {
   text-decoration: none;
   color: #0788ff;
   font-weight: 700;
-  font-size: 30px;
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 40px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -67,6 +65,9 @@ body {
   background-clip: text;
   color: transparent;
   animation: textflow 6s linear infinite;
+}
+.logo{
+padding-left: 27rem;
 }
 .terms {
   font-size: 10px;
@@ -285,7 +286,7 @@ select option {
 }
 
 /* Submit button */
-button[type="submit"] {
+button[type="button"] {
   background: linear-gradient(90deg, #33af1a, #2d9916, #33af1a);
   background-size: 200% auto;
   border: none;
@@ -302,7 +303,7 @@ button[type="submit"] {
   overflow: hidden;
 }
 
-button[type="submit"]::after {
+button[type="button"]::after {
   content: "";
   position: absolute;
   top: 0;
@@ -313,12 +314,12 @@ button[type="submit"]::after {
   transform: skewX(-30deg);
 }
 
-button[type="submit"]:hover::after {
+button[type="button"]:hover::after {
   left: 100%;
   transition: left 0.6s ease;
 }
 
-button[type="submit"]:hover {
+button[type="button"]:hover {
   transform: translateY(-2px);
   filter: brightness(1.05);
 }
@@ -398,7 +399,7 @@ button[type="submit"]:hover {
     width: 95%;
     padding: 14px;
   }
-  button[type="submit"] {
+  button[type="button"] {
     padding: 10px 40px;
   }
 }

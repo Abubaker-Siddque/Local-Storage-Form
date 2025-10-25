@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/Css/style.css">
-    <link rel="shortcut icon" href="/favicon/favi 2.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="/assets/favi 2.jpg">
     <title>Document</title>
 </head>
 
@@ -16,15 +16,7 @@
                 <div class="logo">
                     <a href="#">AbuBaker</a>
                 </div>
-                <div class="hamburger">☰</div>
-                <ul id="nav-links">
-                    <li class="navlist"><a href="#home">HOME</a></li>
-                    <li class="navlist"><a href="#about">ABOUT ME</a></li>
-                    <li class="navlist"><a href="#contact">CONTACT</a></li>
-
-
-                    <button><a href="#contact">LET'S TALK</a></button>
-                </ul>
+                <div class="hamburger"></div>
             </div>
         </nav>
     </section>
@@ -258,7 +250,7 @@
 
 
 
-                    <input type="email" name="email" placeholder="Mobile number or email address" id="email">
+                    <input type="email" name="email" placeholder="Email address" id="email">
                     <input type="password" name="password" placeholder="New password"  minlength="5" id="password" maxlength="10">
 
                     <p class="terms">
@@ -267,7 +259,7 @@ People who use our service may have uploaded your contact information to Faceboo
 By clicking Sign Up, you agree to our <a href="#">Terms, Privacy Policy</a> and <a href="#">Cookies Policy.</a> You may receive SMS notifications from us and can opt out at any time.
                     </p>
 
-                    <button type="submit" class="signup-btn">Sign Up</button>
+                    <button type="button" class="signup-btn" onclick="continueform(event)">Sign Up</button>
                     <h3 class="login-link"><a href="#" onclick="toggleForm('login')">Already have an Account?</a></h3>
                 </form>
             </div>
@@ -281,15 +273,14 @@ By clicking Sign Up, you agree to our <a href="#">Terms, Privacy Policy</a> and 
             <div class="container">
                 <form id="loginForm">
                     <input type="email" id="loginEmail" placeholder="Email address">
-                    <input type="password" id="loginPassword" placeholder="Password" minlength="5" maxlength="10">
-                    <button type="submit" class="signup-btn">Login</button>
+                    <input type="password" id="loginPassword" placeholder="Password">
+                    <button type="button" class="signup-btn" onclick="loginuser()">Login</button>
                     <h3 class="login-link"><a href="#" onclick="toggleForm('signup')">Don't Have An Account?</a></h3>
                 </form>
             </div>
         </section>
     </div>
-
-    <script src="/Java Script/app.js"></script>
+<script src="app.js"></script>
 </body>
 
 </html>
